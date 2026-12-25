@@ -39,12 +39,12 @@ USD, EUR, GBP, AUD, CAD, SGD, MYR, INR, AED, SAR, JPY, CHF, SEK, NZD and HKD
 
 ## Requirements
 
-- MyBill 1.0.50 or newer
+- MyBill 1.0.61 or newer
 - A licensed MyBill installation
 
 ## Version
 
-Current release: **1.0.0**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-stripe/releases) page.
+Current release: **1.0.1**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-stripe/releases) page.
 
 ## Support
 
